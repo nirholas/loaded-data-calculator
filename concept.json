@@ -2,7 +2,7 @@
   "slug": "loaded-data-calculator",
   "name": "Loaded Data Calculator",
   "kind": "tooling",
-  "description": "Plan an explicit v1 loaded-accounts-data-size limit with headroom.",
+  "description": "Static browser tool that wraps resource numbers (payloadBytes, accounts, computeUnits, loadedAccountBytes) in a SHA-256 hashed JSON envelope with a fixed Solana v1 transactionConfig block and a 4,096-byte meter. It computes no limit or headroom.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Plan an explicit v1 loaded-accounts-data-size limit with headroom.
+Wrap transaction resource numbers (payload bytes, accounts, compute units, loaded account bytes) in a hashed JSON envelope with a fixed Solana v1 `transactionConfig` block and show how it sizes against the 4,096-byte limit. It computes no limit or headroom.
 
 ## User flow
 
